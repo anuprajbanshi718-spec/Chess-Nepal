@@ -1,0 +1,6 @@
+{
+  "name": "January1 Chess",
+  "description": "A clean, simple chess game for playing against the computer or a friend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
